@@ -1,0 +1,12 @@
+{
+  "chainName": "ethereum-testnet-sepolia",
+  "consumerAddress": "0x0176A56e5448417C38Cdc9475BbEC330905fE279",
+  "gasLimit": "500000",
+  "blockTimeSeconds": 12,
+  "logSearchMargin": 1200,
+  "feeds": {
+    "ETH": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+    "BTC": "0x1b44F3514812d835EB1BDB0acB33d3fA3351Ee43",
+    "LINK": "0xc59E3633BAAC79493d908e63626716e204A45EdF"
+  }
+}
