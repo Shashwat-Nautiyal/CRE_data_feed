@@ -1,0 +1,15 @@
+# ==========================================================================
+# Project-level CRE configuration shared by all workflows in this project.
+# Holds the RPC endpoints used for simulation and deployment.
+# ==========================================================================
+staging-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      # Public RPC works for simulation. For higher rate limits, set
+      # SEPOLIA_RPC_URL in your .env and use: url: "${SEPOLIA_RPC_URL}"
+      url: https://ethereum-sepolia-rpc.publicnode.com
+
+production-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      url: https://ethereum-sepolia-rpc.publicnode.com

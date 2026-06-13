@@ -1,0 +1,20 @@
+{
+  "name": "token-price-snapshot",
+  "version": "1.0.0",
+  "description": "Chainlink CRE workflow that reads a token's USD price from a Chainlink Data Feed and writes a snapshot on-chain.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "postinstall": "bunx cre-setup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chainlink/cre-sdk": "^1.8.0",
+    "viem": "^2.34.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.21",
+    "typescript": "^5.9.3"
+  }
+}

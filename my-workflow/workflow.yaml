@@ -1,0 +1,19 @@
+# ==========================================================================
+# Workflow-specific configuration. The CLI reads the section matching the
+# --target flag passed to `cre workflow simulate` / `cre workflow deploy`.
+# ==========================================================================
+staging-settings:
+  user-workflow:
+    workflow-name: "token-price-snapshot-staging"
+  workflow-artifacts:
+    workflow-path: "./main.ts"
+    config-path: "./config.staging.json"
+    secrets-path: ""
+# ==========================================================================
+production-settings:
+  user-workflow:
+    workflow-name: "token-price-snapshot-production"
+  workflow-artifacts:
+    workflow-path: "./main.ts"
+    config-path: "./config.production.json"
+    secrets-path: ""
